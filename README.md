@@ -1,3 +1,3 @@
-**"When you view failure as feedback, you get more done. When you view failure as a finality, you get nothing done."**
+**"Open your mind before your mouth."**
 
-— _Jack Butcher_
+— _Aristophanes_
