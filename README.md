@@ -1,3 +1,3 @@
-**"Open your mind before your mouth."**
+**"Be the silent watcher of your thoughts and behavior. You are beneath the thinker."**
 
-— _Aristophanes_
+— _Eckhart Tolle_
