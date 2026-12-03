@@ -1,3 +1,3 @@
-**"Be the silent watcher of your thoughts and behavior. You are beneath the thinker."**
+**"The more you feed your mind with positive thoughts, the more you can attract great things into your life."**
 
-— _Eckhart Tolle_
+— _Roy T. Bennett_
