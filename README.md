@@ -1,3 +1,3 @@
-**"The more you feed your mind with positive thoughts, the more you can attract great things into your life."**
+**"Plants grow weak without wind."**
 
-— _Roy T. Bennett_
+— _Maxime Lagace_
