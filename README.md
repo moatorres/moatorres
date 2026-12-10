@@ -1,3 +1,3 @@
-**"Don't let the fear of losing be greater than the excitement of winning."**
+**"The only thing new in the world is the history you do not know."**
 
-— _Robert Kiyosaki_
+— _Harry S. Truman_
