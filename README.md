@@ -1,3 +1,3 @@
-**"The only thing new in the world is the history you do not know."**
+**"If you do not go within, you go without."**
 
-— _Harry S. Truman_
+— _Neale Donald Walsch_
