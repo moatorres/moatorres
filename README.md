@@ -1,3 +1,3 @@
-**"If you do not go within, you go without."**
+**"Nothing important is learned; it is simply remembered."**
 
-— _Neale Donald Walsch_
+— _Carlos Ruiz Zafon_
