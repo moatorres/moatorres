@@ -1,3 +1,3 @@
-**"When you move beyond your fear, you feel free."**
+**"Success is a poor teacher."**
 
-— _Spencer Johnson_
+— _Robert Kiyosaki_
