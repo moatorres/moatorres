@@ -1,3 +1,3 @@
-**"When you know what you want, and you want it bad enough, you will find a way to get it."**
+**"When you move beyond your fear, you feel free."**
 
-— _Jim Rohn_
+— _Spencer Johnson_
