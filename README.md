@@ -1,3 +1,3 @@
-**"Success is a poor teacher."**
+**"Without the rain there would be no rainbow."**
 
-— _Robert Kiyosaki_
+— _Gilbert Chesterton_
