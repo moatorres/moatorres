@@ -1,3 +1,3 @@
-**"Without the rain there would be no rainbow."**
+**"If you read a lot of books, you're considered well-read. But if you watch a lot of TV, you're not considered well-viewed."**
 
-— _Gilbert Chesterton_
+— _Lily Tomlin_
