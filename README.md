@@ -1,3 +1,3 @@
-**"Whatever satisfies the soul is truth."**
+**"Learn to enjoy every minute of your life. Be happy now. Don't wait for something outside of yourself to make you happy in the future."**
 
-— _Walt Whitman_
+— _Earl Nightingale_
