@@ -1,3 +1,3 @@
-**"Learn to enjoy every minute of your life. Be happy now. Don't wait for something outside of yourself to make you happy in the future."**
+**"Pursue what catches your heart, not what catches your eyes."**
 
-— _Earl Nightingale_
+— _Roy T. Bennett_
