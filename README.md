@@ -1,3 +1,3 @@
-**"Pursue what catches your heart, not what catches your eyes."**
+**"Don't let the past steal your present."**
 
-— _Roy T. Bennett_
+— _Cherralea Morgen_
