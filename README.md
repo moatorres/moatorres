@@ -1,3 +1,3 @@
-**"Don't let the past steal your present."**
+**"There is only one thing in the world worse than being talked about, and that is not being talked about."**
 
-— _Cherralea Morgen_
+— _Oscar Wilde_
