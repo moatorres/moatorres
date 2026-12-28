@@ -1,3 +1,3 @@
-**"There is only one thing in the world worse than being talked about, and that is not being talked about."**
+**"Watch your thoughts, they become words; watch your words, they become actions;"**
 
-— _Oscar Wilde_
+— _Jeff Booth_
