@@ -1,3 +1,3 @@
-**"Watch your thoughts, they become words; watch your words, they become actions;"**
+**"Life must be rich and full of loving-it's no good otherwise, no good at all, for anyone."**
 
-— _Jeff Booth_
+— _Jack Kerouac_
