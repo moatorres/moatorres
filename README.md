@@ -1,3 +1,3 @@
-**"Life must be rich and full of loving-it's no good otherwise, no good at all, for anyone."**
+**"Don't be afraid to see what you see."**
 
-— _Jack Kerouac_
+— _Ronald Reagan_
