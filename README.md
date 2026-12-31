@@ -1,3 +1,3 @@
-**"Don't be afraid to see what you see."**
+**"Integrity is the ability to stand by an idea."**
 
-— _Ronald Reagan_
+— _Ayn Rand_
