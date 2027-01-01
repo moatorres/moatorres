@@ -1,3 +1,3 @@
-**"Integrity is the ability to stand by an idea."**
+**"Peace begins with a smile."**
 
-— _Ayn Rand_
+— _Mother Teresa_
